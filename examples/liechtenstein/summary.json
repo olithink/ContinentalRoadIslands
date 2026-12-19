@@ -1,0 +1,55 @@
+{
+  "version": "0.5",
+  "road_policy": "road",
+  "ferries": "river",
+  "ferry_stats": {},
+  "ferry_dependent": 0,
+  "road_only_candidates": 10,
+  "ferry_uncertain_candidates": 0,
+  "place_radius_m": 250,
+  "place_ambiguity_m": 25,
+  "place_audit": {
+    "no_street_within_radius": 10,
+    "assigned": 31
+  },
+  "scope": "regional",
+  "source": "liechtenstein.osm.pbf",
+  "timestamp": "2026-12-18T21:21:19Z",
+  "pbf_sha256": "86cc46e5b65d7bbb9f493abef930b4f22697d136460c4934c4a4fca1f9cc76eb",
+  "land_source": "ne_10m_land.zip",
+  "land_sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+  "coverage": "liechtenstein.poly",
+  "min_km": 0.3,
+  "boundary_buffer_deg": 0.05,
+  "boundary_policy": "exclude",
+  "boundary_contact_counts": {
+    "touches": 8
+  },
+  "boundary_excluded": 8,
+  "quality_review_candidates": 10,
+  "road_nodes": 38487,
+  "components": 58,
+  "road_ways": 6411,
+  "filter_counts": {
+    "road_ways": 6411,
+    "excluded_track_quality_unknown": 709,
+    "excluded_rough_track": 701,
+    "excluded_other": 34432,
+    "excluded_rough_road": 40,
+    "excluded_area": 38
+  },
+  "excluded": {
+    "boundary_contacts": 8
+  },
+  "main_networks": [
+    {
+      "id": 423,
+      "km": 591.293,
+      "nodes": 36991
+    }
+  ],
+  "anchors": [],
+  "analysis_seconds": 10.25,
+  "candidates": 10,
+  "caveat": "OSM topology, approximate coastline, heuristic road quality and ferry tags; candidates are not proof of actual isolation. Regional extracts cannot establish worldwide isolation. Unsurveyed roads and unmapped tags may change results."
+}

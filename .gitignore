@@ -1,0 +1,37 @@
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+# IDE / OS / local configuration
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+# Downloaded OSM data (bundled small fixtures live in tests/fixtures)
+*.osm.pbf
+!tests/fixtures/*.osm.pbf
+*.osh.pbf
+*.pbf.part
+data/*.part
+data/*.osm
+data/*.osm.gz
+data/*.osc.gz
+data/*.poly
+!data/liechtenstein.poly
+!data/switzerland.poly
+!data/alaska.poly
+data/*.zip
+!data/ne_10m_land.zip
+# New analysis outputs; fixed, documented examples live in examples/
+results/
+output/
